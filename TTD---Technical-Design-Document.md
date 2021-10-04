@@ -1,5 +1,5 @@
-                                                                                                                           Technical Design Document
-                                                                                                                              [Incremental Firebase]
+                                                                                                     Technical Design Document
+                                                                                                        [Incremental Firebase]
 
 Bisa Dilihat juga di Notion.so supaya lengkap, Klik Link dibawah :
 
